@@ -1,131 +1,120 @@
 {
   "rivers": {
     "arfn5": {
-      "cfs": 5980,
-      "time": "2026-11-02T23:00:00Z",
-      "category": "action",
-      "stage_ft": 9.01,
-      "issued": "2026-10-30T15:48:00Z",
+      "cfs": 306,
+      "time": "2026-12-04T14:00:00Z",
+      "category": "below action",
+      "stage_ft": 4.61,
+      "issued": "2026-12-03T17:11:00Z",
       "at_horizon": false,
       "observed": false
     },
     "frmn5": {
-      "cfs": 7790,
-      "time": "2026-11-03T00:00:00Z",
+      "cfs": 2360,
+      "time": "2026-12-04T14:00:00Z",
       "category": "below action",
-      "stage_ft": 6.69,
-      "issued": "2026-10-30T15:48:00Z",
+      "stage_ft": 2.53,
+      "issued": "2026-12-03T17:11:00Z",
       "at_horizon": false,
       "observed": false
     },
     "shrn5": {
-      "cfs": 10000,
-      "time": "2026-11-03T08:00:00Z",
-      "category": "action",
-      "stage_ft": 13.99,
-      "issued": "2026-10-30T15:48:00Z",
+      "cfs": 1570,
+      "time": "2026-12-04T14:00:00Z",
+      "category": "below action",
+      "stage_ft": 8.62,
+      "issued": "2026-12-03T17:11:00Z",
       "at_horizon": false,
       "observed": false
     },
     "azrn5": {
-      "cfs": 3150,
-      "time": "2026-10-30T15:15:00Z",
+      "cfs": 710,
+      "time": "2026-12-04T12:15:00Z",
       "category": "undefined",
-      "stage_ft": 9.23,
-      "issued": "2026-10-30T15:15:00Z",
+      "stage_ft": 7.23,
+      "issued": "2026-12-04T12:15:00Z",
       "at_horizon": false,
       "observed": true
     },
     "lpfn5": {
-      "cfs": 1140,
-      "time": "2026-11-02T23:00:00Z",
+      "cfs": 42,
+      "time": "2026-12-04T16:00:00Z",
       "category": "undefined",
-      "stage_ft": 9.46,
-      "issued": "2026-10-30T15:48:00Z",
+      "stage_ft": 2.85,
+      "issued": "2026-12-03T17:11:00Z",
       "at_horizon": false,
       "observed": false
     }
   },
   "outlooks": {
-    "2026-10-31T12:00:00+00:00": {
-      "level": 1,
-      "start": "2026-10-30T16:00:00Z",
-      "end": "2026-10-31T12:00:00Z",
-      "issued": "2026-10-30T15:56:00+00:00"
-    },
-    "2026-11-01T12:00:00+00:00": {
+    "2026-12-05T12:00:00+00:00": {
       "level": 0,
-      "start": "2026-10-31T12:00:00+00:00",
-      "end": "2026-11-01T12:00:00+00:00",
+      "start": "2026-12-04T12:00:00+00:00",
+      "end": "2026-12-05T12:00:00+00:00",
       "issued": null
     },
-    "2026-11-02T12:00:00+00:00": {
-      "level": 3,
-      "start": "2026-11-01T12:00:00Z",
-      "end": "2026-11-02T12:00:00Z",
-      "issued": "2026-10-30T08:19:00+00:00"
-    },
-    "2026-11-03T12:00:00+00:00": {
+    "2026-12-06T12:00:00+00:00": {
       "level": 0,
-      "start": "2026-11-02T12:00:00+00:00",
-      "end": "2026-11-03T12:00:00+00:00",
+      "start": "2026-12-05T12:00:00+00:00",
+      "end": "2026-12-06T12:00:00+00:00",
       "issued": null
     },
-    "2026-11-04T12:00:00+00:00": {
+    "2026-12-07T12:00:00+00:00": {
       "level": 0,
-      "start": "2026-11-03T12:00:00+00:00",
-      "end": "2026-11-04T12:00:00+00:00",
+      "start": "2026-12-06T12:00:00+00:00",
+      "end": "2026-12-07T12:00:00+00:00",
+      "issued": null
+    },
+    "2026-12-08T12:00:00+00:00": {
+      "level": 0,
+      "start": "2026-12-07T12:00:00+00:00",
+      "end": "2026-12-08T12:00:00+00:00",
+      "issued": null
+    },
+    "2026-12-09T12:00:00+00:00": {
+      "level": 0,
+      "start": "2026-12-08T12:00:00+00:00",
+      "end": "2026-12-09T12:00:00+00:00",
       "issued": null
     }
   },
   "timing": {
     "Farmington": {
       "window": {
-        "start": "2026-10-30T21:00:00-06:00",
-        "end": "2026-10-31T03:00:00-06:00",
+        "start": "2026-12-04T17:00:00-07:00",
+        "end": "2026-12-05T05:00:00-07:00",
         "open_end": false
       },
-      "issued": "2026-10-30T12:02:06+00:00"
+      "issued": "2026-12-04T12:01:54+00:00"
     },
     "Aztec": {
       "window": {
-        "start": "2026-10-30T21:00:00-06:00",
-        "end": "2026-10-31T06:00:00-06:00",
+        "start": "2026-12-04T17:00:00-07:00",
+        "end": "2026-12-05T05:00:00-07:00",
         "open_end": false
       },
-      "issued": "2026-10-30T12:02:06+00:00"
+      "issued": "2026-12-04T12:01:54+00:00"
     },
     "Bloomfield": {
       "window": {
-        "start": "2026-10-30T21:00:00-06:00",
-        "end": "2026-10-31T06:00:00-06:00",
+        "start": "2026-12-04T17:00:00-07:00",
+        "end": "2026-12-05T05:00:00-07:00",
         "open_end": false
       },
-      "issued": "2026-10-30T12:02:06+00:00"
+      "issued": "2026-12-04T12:01:54+00:00"
     },
     "Shiprock": {
       "window": {
-        "start": "2026-10-30T18:00:00-06:00",
-        "end": "2026-10-31T03:00:00-06:00",
+        "start": "2026-12-04T17:00:00-07:00",
+        "end": "2026-12-04T23:00:00-07:00",
         "open_end": false
       },
-      "issued": "2026-10-30T12:02:06+00:00"
+      "issued": "2026-12-04T12:01:54+00:00"
     }
   },
-  "reservoirs": {
-    "navajo": {
-      "elevation_ft": 6047.63,
-      "storage_af": 1143965.0,
-      "inflow_cfs": 4949.0,
-      "release_cfs": 264.0,
-      "date": "2026-10-29",
-      "source": "https://www.usbr.gov/rsvrWater/rsv40Day.html?reservoirtype=Reservoir&siteid=920",
-      "storage_change_af": 9254.0,
-      "issued": null,
-      "future_release_verified": false,
-      "note": "Daily average total release and computed inflow; not instantaneous flow or a future release schedule."
-    }
-  },
-  "errors": [],
-  "checked": "2026-10-30T16:23:16.358291+00:00"
+  "reservoirs": {},
+  "errors": [
+    "reservoirs/navajo: Missing USBR Navajo daily value"
+  ],
+  "checked": "2026-12-04T13:32:02.008619+00:00"
 }
